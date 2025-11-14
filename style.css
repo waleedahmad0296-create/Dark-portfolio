@@ -1,0 +1,620 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(0, 0, 33);
+    color: white;
+    font-family: poppins, sans-serif;
+}
+
+/* NAVBAR FULL BACKGROUND  */
+.nav-bar {
+    width: 100%;
+    background-color: rgb(18, 18, 62);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Centered Container for navbar content */
+.nav-container {
+    max-width: 1200px;
+    /* stops spreading too wide */
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* space between left and right sections */
+    align-items: center;
+    padding: 0 20px;
+    /* inner side padding */
+}
+
+/* Left section (logo/text) */
+.left {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+}
+
+/* Right section (menu links) */
+.right ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.right ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.right ul li a:hover {
+    color: rgb(153, 153, 226);
+}
+
+main hr {
+    border: 0;
+    background: #9c97f1;
+    height: 1.2px;
+    margin: 60px 84px;
+}
+
+.left {
+    font-size: 1.5rem;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 6px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+/* Home section */
+.homesection {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* center the inner container */
+    align-items: center;
+    background-color: rgb(0, 0, 33);
+    /* optional - use your theme color */
+    padding: 120px 0;
+    /* space from top & bottom */
+}
+
+/* Centered content wrapper */
+.home-container {
+    max-width: 1200px;
+    /* stops spreading left/right */
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 20px;
+    /* small inner padding */
+}
+
+/* Left Side */
+.leftsection {
+    font-size: 2.2rem;
+    flex: 1;
+}
+
+.leftsection .buttons {
+    padding: 50px 0;
+}
+
+.leftsection .btn {
+    padding: 12px;
+    background-color: #1e2167;
+    color: white;
+    border: 2px solid white;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Right Side */
+.rightsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.rightsection img {
+    width: 300px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    box-shadow: 0 0 25px rgba(138, 43, 226, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.rightsection img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px rgba(138, 43, 226, 0.6);
+}
+
+.purple {
+    color: blueviolet;
+}
+
+.text-gray {
+    color: grey;
+}
+
+#element {
+    color: blueviolet;
+}
+
+/*  About Session */
+.about-section {
+    width: 100%;
+    background: rgb(0, 0, 33);
+    /* full-width background */
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    /* centers inner container */
+    padding: 100px 0;
+}
+
+/* Centered content wrapper */
+.about-inner {
+    max-width: 1200px;
+    /* stops spreading left/right */
+    width: 100%;
+    padding: 0 20px;
+    /* small side padding */
+}
+
+/* Section title */
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+    color: #fff;
+}
+
+.section-title span {
+    color: blueviolet;
+}
+
+/* Container layout */
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 50px;
+}
+
+/* Left image */
+.about-img {
+    flex: 1 1 300px;
+}
+
+.about-img img {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid #fff;
+    box-shadow: 0 0 25px rgba(138, 43, 226, 0.4);
+    transition: 0.3s ease;
+}
+
+.about-img img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(138, 43, 226, 0.5);
+}
+
+/* Right content */
+.about-content {
+    flex: 2 1 500px;
+}
+
+.about-content h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.about-content .intro {
+    color: #aaa;
+    font-size: 1rem;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Info box */
+.info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info li {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.info strong {
+    color: #fff;
+    width: 120px;
+    display: inline-block;
+}
+
+/* Description */
+.description {
+    color: #bbb;
+    line-height: 1.6;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+/* Skill section */
+
+.skills-section {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.skills-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.skills-section span {
+    color: #8a2be2;
+}
+
+.skills-section p {
+    color: #777;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.skill-container {
+    max-width: 600px;
+    margin: 0 auto 80px;
+}
+
+.skill {
+    margin-bottom: 30px;
+    text-align: left;
+    position: relative;
+}
+
+.skill p {
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #8a2be2, #4e00c2);
+    border-radius: 5px;
+    transition: width 1.5s ease;
+}
+
+.count {
+    position: absolute;
+    right: 0;
+    top: -5px;
+    font-size: 0.9rem;
+}
+
+
+.circular-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.circle {
+    position: relative;
+    width: 150px;
+    height: 150px;
+}
+
+.circle svg {
+    width: 150px;
+    height: 150px;
+    transform: rotate(-90deg);
+}
+
+.circle circle {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.1);
+    stroke-width: 10;
+}
+
+.circle .progress-ring {
+    stroke: #8a2be2;
+    stroke-width: 10;
+    stroke-linecap: round;
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    transition: stroke-dashoffset 1.5s ease;
+}
+
+.number {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.number h3 {
+    font-size: 1.5rem;
+}
+
+.number p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
+/* services Section */
+.services {
+    background-color: rgb(0, 0, 33);
+    color: #fff;
+    padding: 100px 10%;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.section-title span {
+    color: blueviolet;
+}
+
+.section-subtitle {
+    color: #aaa;
+    max-width: 600px;
+    margin: 0 auto 50px;
+    line-height: 1.6;
+}
+
+/* Main container for alignment like About section */
+.service-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Service Grid (like about-container) */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Individual Service Boxes */
+.service-box {
+    background: #0A0A40;
+    padding: 30px 20px;
+    border: 1px solid #1E1E60;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.service-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 16px rgba(138, 43, 226, 0.4);
+}
+
+/* Icons and Text Styling */
+.icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.service-box h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.service-box p {
+    font-size: 0.95rem;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+
+
+/* contact section */
+.contact-section {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: rgb(0, 0, 33);
+    backdrop-filter: blur(10px);
+}
+
+.contact-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: rgb(0, 0, 33);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border: 2px solid #8a2be2;
+    box-shadow: 0 0 10px rgba(138, 43, 226, 0.5);
+}
+
+.btn-send {
+    background: #8a2be2;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-send:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(138, 43, 226, 0.4);
+}
+
+footer {
+    background: #0A0A40;
+    color: #fff;
+    padding-top: 40px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Main footer container — same width rule as About & Services */
+.footer {
+    max-width: 1200px;
+    /* Keeps content aligned with navbar width */
+    margin: 0 auto;
+    /* Centers footer content */
+    padding: 0 10%;
+    /* Adds space on smaller screens */
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 40px;
+    padding-bottom: 20px;
+}
+
+.footer-first h3 {
+    font-size: 1.3rem;
+    color: #b084f9;
+}
+
+.footer-first p {
+    font-size: 0.9rem;
+    color: #bbb;
+    margin-top: 8px;
+    max-width: 280px;
+    line-height: 1.5;
+}
+
+.footer-second h4 {
+    font-size: 1.1rem;
+    color: #b084f9;
+    margin-bottom: 10px;
+}
+
+.footer-second ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-second ul li a {
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-second ul li a:hover {
+    color: #b084f9;
+    text-decoration: underline;
+}
+
+.footer-rights {
+    text-align: center;
+    color: #aaa;
+    border-top: 1px solid #222;
+    padding: 15px 0;
+    font-size: 0.85rem;
+    margin-top: 20px;
+}
